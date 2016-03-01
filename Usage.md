@@ -1,7 +1,7 @@
 ## Introduction
 This guide will walk you through the process of creating a new plugin and specifying it's data such as it's name, description, version, icon, and thumbnail to be used with the plugin loader.  
-This guide assumes you have knowledge of and are comfortable using C# and Visual Studio.
-If you are not then... Well i don't know what to tell you aside from "this guide will NOT be teaching you C# or VisualStudio" as those topics are far too broad for the scope of this guide.  
+This guide assumes you have are comfortable using Visual Studio.
+This guide will NOT be teaching you how to use Visual Studio" as that topic is far too broad for the scope of this guide.  
   
 ## Creating a plugin
 To create your own plugin you first need to include a few key assemblies from your SlimeRancher's "Managed" folder located under it's data folder.  

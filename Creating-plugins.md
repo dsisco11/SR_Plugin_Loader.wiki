@@ -41,9 +41,9 @@ Notice how the description is specified as a literal string with the @ symbol
 Doing this allows you to more easily specify exactly how your plugins description text will appear on the menu ingame.  
 Since any tabs or line-breaks are rendered displayed correctly ingame you don't want to tab those lines over just to get them to line up with your variable declaration as doing so would make the text ingame horribly misaligned!  
   
-In addition to a _NAME_, _VERSION_, and _DESCRIPTION_ it is possible to give your plugin an icon and thumbnail/banner.  
+In addition to a _name_, _version_, and _description_ it is possible to give your plugin an icon and thumbnail/banner.  
 Simply include an image named icon.png or thumb.png along with your plugins dll file for the user to install.
-<img href="http://i.imgur.com/FZPGr9m.jpg"/>
+<img src="http://i.imgur.com/FZPGr9m.jpg"/>
   
 Every plugin must also include an entry and exit point.  
 You do this by declaring two functions named _Load_ and _Unload_.  

@@ -50,7 +50,7 @@ Every plugin must also include an entry and exit point.
 You do this by declaring two functions named _Load_ and _Unload_.  
 Keep in mind that these functions have to be both _public_ and _static_ as well.  
 <img src="http://i.imgur.com/TzgXc6M.png"/>  
-I'm getting really tired of making all these screenshots.  
+  
   
 These functions allow your plugin to be loaded and unloaded.  
 In the load function what you want to do is spawn a new unity _GameObject_ in the world and attach a your custom _MonoBehaviour_ class to it.  

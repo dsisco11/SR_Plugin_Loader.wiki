@@ -61,8 +61,8 @@ Now we can't forget to allow the plugin to be unloaded so we need to destroy the
   
 That's it for the _SR_Plugin_ part, now you put your plugins logic in that custom _MonoBehaviour_ class you made earlier to handle your plugins actual logic.  
 
-If you are unfamiliar with how unity behaviour classes work then I recommend <a href="https://unity3d.com/learn/tutorials/modules/beginner/scripting/awake-and-start">reading this.</a>  
-Additional information about _MonoBehaviour_ type classes can be found on the <a href="http://docs.unity3d.com/ScriptReference/MonoBehaviour.html">unity wiki.</a>  
+If you are unfamiliar with how unity behaviour classes work then I recommend <a href="https://unity3d.com/learn/tutorials/modules/beginner/scripting/awake-and-start">reading this</a>.  
+Additional information about _MonoBehaviour_ type classes can be found on the <a href="http://docs.unity3d.com/ScriptReference/MonoBehaviour.html">unity wiki</a>.  
   
   
   

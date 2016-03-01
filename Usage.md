@@ -18,9 +18,31 @@ Now include the plugin loader in a _using_ statement at the top of the class fil
 <img src="http://i.imgur.com/K8ipHrp.png"/>  
 
 All plugins *MUST* specify data about themselves, their name at the very least.  
-This is done by creating a static instance of the Plugin_Data class with the variable named _PLUGIN_INFO_.  
-<img src="http://i.imgur.com/utUliYn.png"/>  
+This is done by creating a static instance of the _Plugin_Data_ class with the variable named _PLUGIN_INFO_.  
+<img src="http://i.imgur.com/xFAQ8Ch.png"/>  
   
+Notice how the description is specified as a literal string with @""  
+Doing this allows you to more easily specify exactly how your plugins description text will appear on the menu ingame.  
+Since any tabs or line-breaks are rendered displayed correctly ingame you don't want to tab those lines over just to get them to line up with your variable declaration as doing so would make the text ingame horribly misaligned!  
+  
+Every plugin must also include an entry and exit point.  
+You do this by declaring two functions named _Load_ and _Unload_.  
+Keep in mind that these functions have to be both _public_ and _static_ as well.  
+<img src="http://i.imgur.com/TzgXc6M.png"/>  
+I'm getting really tired of making all these screenshots.  
+  
+These functions allow your plugin to obviously be loaded and unloaded.  
+In the load function what you want to do is spawn a new unity _GameObject_ in the world and attach a your custom _MonoBehaviour_ class to it (we'll get to this custom class next).  
+<img src="http://i.imgur.com/izb4NZn.png"/>  
+  
+Do not forget to call 
+
+
+
+
+
+
+
 
 
 Now you need to reference the assemblies we imported earlier but I'm not going to baby you so all I'll say is this.

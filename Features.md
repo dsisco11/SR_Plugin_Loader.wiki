@@ -11,6 +11,7 @@ Using the debug console gives you an easy way to see what's going on inside your
 To print output in this console use "DebugHud.Log()". This logging function has string formatting built in for convenience.
 
 Examples:
+    
     DebugHud.Log("Hello World");
     
     int i = 900;

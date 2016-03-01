@@ -5,7 +5,7 @@ The plugin loader has it's own debug console that is separate from unity's becau
 So I made a separate one just for plugin creators.
 Those keen eyed of you might have spotted this little fiend in a corner of your screen ingame.  
 <img src="http://i.imgur.com/HIQBWv0.png" />  
-This is an alert telling you that there is new output in the debug console.
+This is an alert telling you the debug console has new output.
 
 Using the debug console gives you an easy way to see what's going on inside your plugin.
 To print output in this console use "DebugHud.Log()". This logging function has string formatting built in for convenience.

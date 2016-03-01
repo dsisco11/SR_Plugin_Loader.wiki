@@ -37,7 +37,7 @@ All plugins *MUST* specify data about themselves, their name at the very least.
 This is done by creating a static instance of the _Plugin_Data_ class with the variable named _PLUGIN_INFO_.  
 <img src="http://i.imgur.com/xFAQ8Ch.png"/>  
   
-Notice how the description is specified as a literal string with @""  
+Notice how the description is specified as a literal string with the @ symbol  
 Doing this allows you to more easily specify exactly how your plugins description text will appear on the menu ingame.  
 Since any tabs or line-breaks are rendered displayed correctly ingame you don't want to tab those lines over just to get them to line up with your variable declaration as doing so would make the text ingame horribly misaligned!  
   

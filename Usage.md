@@ -47,14 +47,14 @@ Keep in mind that these functions have to be both _public_ and _static_ as well.
 <img src="http://i.imgur.com/TzgXc6M.png"/>  
 I'm getting really tired of making all these screenshots.  
   
-These functions allow your plugin to obviously be loaded and unloaded.  
-In the load function what you want to do is spawn a new unity _GameObject_ in the world and attach a your custom _MonoBehaviour_ class to it (we'll get to this custom class next).  
-In this case the custom class name is _ExtraControls_.  
+These functions allow your plugin to be loaded and unloaded.  
+In the load function what you want to do is spawn a new unity _GameObject_ in the world and attach a your custom _MonoBehaviour_ class to it.  
+In this case the custom class name is _ExtraControls_, so be sure to replace that with the name of your own custom class.  
 <img src="http://i.imgur.com/izb4NZn.png"/>  
   
 Do not forget to call _UnityEngine.Object.DontDestroyOnLoad(SR_Plugin.root);_ or your plugin's game object will be 
 destroyed when the user loads their game from the main menu, or at any other point for that matter.  
-Ignore the line below that in the picture, it is a thing specific to that plugin and isn't related to the loader.  
+Ignore the line below that in the picture, it is a thing specific to using the <a href="">SiscosHooks library</a> and isn't related to the loader.  
   
 Now we can't forget to allow the plugin to be unloaded so we need to destroy the plugin's game object in our _Unload_ function.  
 <img src="http://i.imgur.com/ixpR9Xv.png"/>  

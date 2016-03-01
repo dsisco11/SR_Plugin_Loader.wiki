@@ -1,7 +1,7 @@
 Here you will find a list of features the plugin loader offers.
 
 ## Debug Console
-The plugin loader has it's own debug console that is separate from unity's because I feel unity's logs are too jumbled and include too much useless information for anyone who doesn't have direct access to the games actual source code. (line numbers in the unity logs are always present but are useless for plugin developers.  
+The plugin loader has it's own debug console that is separate from unity's because I feel the unity logs are just too jumbled. they include too much information that is useless for anyone who doesn't have direct access to the games actual source code. line numbers in the unity logs are always present but are useless for plugin developers.  
 So I made a separate one just for plugin creators.
 Those keen eyed of you might have spotted this little fiend in a corner of your screen ingame.  
 <img src="http://i.imgur.com/HIQBWv0.png" />  

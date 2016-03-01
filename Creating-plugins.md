@@ -12,14 +12,15 @@ So you referenced all the assemblies you need and now you're feelin' really toug
 Well calm down now because here's where it gets hard.  
 You see the plugin loader requires all plugins to have a special class by the name of "SR_Plugin" and it has to be _public_ _static_  
 So make a new class in your project and name it _SR_Plugin_, then make it _public_ and _static_.  
-<img src="http://i.imgur.com/WL5SnuM.png"/>
+`public static SR_Plugin`  
+  
   
 Now include the plugin loader in a _using_ statement at the top of the class file.  
-<img src="http://i.imgur.com/K8ipHrp.png"/>  
+`using SR_PluginLoader;`
   
 At this point let's go ahead and side-track to setup the other class that will handle your plugins actual logic.
-Create a new class and name it whatever you want, but it needs to inherit from _MonoBehaviour_, so out to the side of your class definition put " : MonoBehaviour" like this.
-<img src="http://i.imgur.com/NwO7xjl.png" />  
+Create a new class and name it whatever you want, but it needs to inherit from _MonoBehaviour_.  
+`public static class My_Sick_Mod_2016 : MonoBehaviour`  
 Good. Beautiful. Fantastic.  
   
 

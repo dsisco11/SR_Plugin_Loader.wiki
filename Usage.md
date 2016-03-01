@@ -16,6 +16,22 @@ So make a new class in your project and name it _SR_Plugin_, then make it _publi
   
 Now include the plugin loader in a _using_ statement at the top of the class file.  
 <img src="http://i.imgur.com/K8ipHrp.png"/>  
+  
+At this point let's go ahead and side-track to setup the other class that will handle your plugins actual logic.
+Create a new class and name it whatever you want, but it needs to inherit from _MonoBehaviour_, so out to the side of your class definition put " : MonoBehaviour" like this.
+<img src="http://i.imgur.com/NwO7xjl.png" />  
+Good. Beautiful. Fantastic.  
+  
+
+Now you need to reference the assemblies we imported earlier but I'm not going to baby you so all I'll say is this.
+At the top of the file add a _using_ statement for each of those assemblies.
+  
+  
+  
+<img src="http://i.imgur.com/SH7gLmF.png"/>  
+Well it looks like somebody screencapped it _and_ highlighted it FOR you, How will you ever learn at this rate?  
+  
+Anyhow let's head back to the _SR_Plugin_ class.  
 
 All plugins *MUST* specify data about themselves, their name at the very least.  
 This is done by creating a static instance of the _Plugin_Data_ class with the variable named _PLUGIN_INFO_.  
@@ -33,23 +49,19 @@ I'm getting really tired of making all these screenshots.
   
 These functions allow your plugin to obviously be loaded and unloaded.  
 In the load function what you want to do is spawn a new unity _GameObject_ in the world and attach a your custom _MonoBehaviour_ class to it (we'll get to this custom class next).  
+In this case the custom class name is _ExtraControls_.  
 <img src="http://i.imgur.com/izb4NZn.png"/>  
   
-Do not forget to call 
-
-
-
-
-
-
-
-
-
-Now you need to reference the assemblies we imported earlier but I'm not going to baby you so all I'll say is this.
-At the top of the file add a _using_ statement for each of those assemblies.
+Do not forget to call _UnityEngine.Object.DontDestroyOnLoad(SR_Plugin.root);_ or your plugin's game object will be 
+destroyed when the user loads their game from the main menu, or at any other point for that matter.  
+Ignore the line below that in the picture, it is a thing specific to that plugin and isn't related to the loader.  
   
+Now we can't forget to allow the plugin to be unloaded so we need to destroy the plugin's game object in our _Unload_ function.  
+<img src="http://i.imgur.com/ixpR9Xv.png"/>  
   
+That's it for the _SR_Plugin_ part, now you put your plugins logic in that custom _MonoBehaviour_ class you made earlier to handle your plugins actual logic.  
+
+If you are unfamiliar with how unity behaviour classes work then I recommend reading <a href="https://unity3d.com/learn/tutorials/modules/beginner/scripting/awake-and-start">this for starters.</a>  
+Additional information about _MonoBehaviour_ type classes can be found on the <a href="http://docs.unity3d.com/ScriptReference/MonoBehaviour.html">unity wiki.</a>  
   
-<img src="http://i.imgur.com/SH7gLmF.png"/>  
-Well it looks like somebody screencapped it _and_ highlighted it FOR you, How will you ever learn at this rate?  
-  
+Thanks for choosing this as your plugins loader and good luck with all of your future plugins!

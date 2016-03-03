@@ -42,7 +42,7 @@ Notice how the description is specified as a literal string with the @ symbol
 Doing this allows you to more easily specify exactly how your plugins description text will appear on the menu ingame.  
 Since any tabs or line-breaks are rendered displayed correctly ingame you don't want to tab those lines over just to get them to line up with your variable declaration as doing so would make the text ingame horribly misaligned!  
   
-In addition to a _name_, _version_, and _description_ it is possible to give your plugin an icon and thumbnail/banner.  
+In addition to a _name_, _author_, _version_, and _description_ it is possible to give your plugin an icon and thumbnail/banner.  
 Simply add an image named icon.png or thumb.png as a resource to your plugin. The plugin loader will load the first resource named _thumb.png_ and _icon.png_ as the thumbnail and icon for a plugin.  
   
   

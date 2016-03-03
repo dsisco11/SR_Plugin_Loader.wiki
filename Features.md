@@ -1,7 +1,7 @@
 Here you will find a list of features the plugin loader offers.
 
 ## Works on all versions of SlimeRancher  
-Due to the unique installer created for the plugin loader it will work on any version of the game, even unreleased versions as it is not dependent on CIL opcode _offsets_!  
+Due to the unique installer used it will work on any version of the game, even unreleased versions as it is not dependent on byte-code _offsets_!  
   
 ## Auto updater
 The plugin loader has an auto updater so you'll never have to worry about missing out on a new version!

@@ -1,0 +1,101 @@
+Here you can find a list of all the events offered by the library and information about the arguments they give and the value types they can return.  
+  
+All of these events are under the `SiscosHooks.HOOK_ID enum`.  
+  
+  
+### VacPak_Think  
+Called at the beginning of the VakPak's update function.  
+**Class**: `WeaponVacuum`  
+***
+  
+### PreEntitySpawn  
+Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.  
+**Class**: `DirectedActorSpawner`  
+**Args**: `int num, Randoms rand`  
+***
+  
+### EntitySpawner_Init  
+You can change the default spawn ratios here. Look at `((DirectedActorSpawner)sender).cell` which is an instance of the `CellDirector` class.  
+**Class**: `DirectedActorSpawner`  
+***
+  
+### EconomyInit  
+Beginning of the economy's initialization. Modify the senders `baseValueMap` var to change item base values.  
+**Class**: `EconomyDirector`  
+***
+  
+### Player_ApplyUpgrade  
+Fires whenever we need to alter the stats on something because the player is spawning.  
+**Class**: `PlayerState`  
+**Args**: `UpgradeFlag upgrade`  
+***
+  
+### Player_CanGetUpgrade  
+Returns a `boolean` value indicating weather or not the player is able to buy an upgrade.  
+**Class**: `PlayerState`  
+**Args**: `UpgradeFlag upgrade`  
+**Returns**: `bool`  
+***
+
+### Player_Damaged  
+Fires whenever the player takes damage, but before the damage is subtracted from the players health, make the sender return true to kill the player.  
+**Class**: `PlayerState`  
+**Args**: `int damage`  
+**Returns**: `bool is_player_dead_now`  
+***
+  
+### Player_LoseEnergy  
+Fires whenever the player should loose energy but before the energy is subtracted.  
+**Class**: `PlayerState`  
+**Args**: `float energy_lost`  
+***
+  
+### Player_SetEnergy  
+Fires whenever the players energy value is being altered.  
+**Class**: `PlayerState`  
+**Args**: `int energy`  
+***
+  
+### Vac_Can_Capture  
+Called to check if an entity can be sucked up by the VacPak.  
+**Class**: `Vacuumable` (the entity being checked)  
+**Returns**: `bool can_suck_up`  
+***
+  
+### Vac_Capture  
+Called to perform capture logic on an entity, an entity is 'captured' when sucked into the VacPak and enters the inventory.  
+**Class**: `Vacuumable` (the entity being checked)  
+***
+  
+### CellDirector_Pre_Update  
+???  
+**Class**: `CellDirector`  
+***
+  
+### CellDirector_Post_Update  
+???  
+**Class**: `CellDirector`  
+***
+  
+
+### Get_Available_Saves  
+Returns a list of available save files, for the LoadGame screen on the main menu.  
+**Returns**: `List<string> save_files` _A list of available save files_.  
+***
+  
+
+### Get_Save_Directory  
+You can change where the game saves & loads world files from with this.  
+**Returns**: `string save_file_path`
+***
+  
+
+### Pre_Save_Game  
+Fires right before the game writes the save file.  
+***  
+  
+### Pre_Load_Game  
+Fires right before the game loads a save file.  
+**Args**: `string fileName`  
+***  
+  

@@ -36,7 +36,7 @@ Anyhow let's head back to the _SR_Plugin_ class.
 
 All plugins *MUST* specify data about themselves, their name at the very least.  
 This is done by creating a static instance of the _Plugin_Data_ class with the variable named _PLUGIN_INFO_.  
-<img src="http://i.imgur.com/xFAQ8Ch.png"/>  
+<img src="http://i.imgur.com/FeYI5af.png"/>  
   
 Notice how the description is specified as a literal string with the @ symbol  
 Doing this allows you to more easily specify exactly how your plugins description text will appear on the menu ingame.  

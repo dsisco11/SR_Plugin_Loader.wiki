@@ -1,9 +1,9 @@
 **To setup an event hook**  
-`SiscoHook.register(this, HOOK_ID, callback);`  
+`SiscosHooks.register(this, HOOK_ID, callback);`  
   
 **How registering for an event works**  
 When you register for an event you are giving the library a _registrar_, _event id_, and _callback_.  
-A registrar is an object to tag the event under, each registered event is put into a list of other registered events for a registrar. This is so later you can call `SiscoHook.unregister_all(this);` and clear up all of the events you registered.  
+A registrar is an object to tag the event under, each registered event is put into a list of other registered events for a registrar. This is so later you can call `SiscosHooks.unregister_all(this);` and clear up all of the events you registered.  
   
 **Every event fires the same kind of callback**  
 An event callback function is defined as such: `public Sisco_Return my_callback(ref object sender, ref object[] args)`  
@@ -15,7 +15,7 @@ In reality weather the callback is public or private doesn't matter though.
 Modifying any of the objects in this list will change the event's arguments to match.  
   
 Because they are in object form it is important to know argument types the event function received.  
-You can find a list of events and their arguments <a href="https://github.com/dsisco11/SiscosHooks/wiki/Events-List">HERE</a>.  
+You can find a list of events and their arguments <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Events-List">HERE</a>.  
   
 **Returning values from an event callback**  
 Please note that if you are just wanting to modify an events argument values then you don't need to return anything but _null_ from your callback. The callback return values serve a different purpose.  

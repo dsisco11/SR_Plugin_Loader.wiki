@@ -14,8 +14,8 @@ In reality weather the callback is public or private doesn't matter though.
 - The second argument is a reference to all of the arguments the calling function received, but in object form.  
 Modifying any of the objects in this list will change the event's arguments to match.  
   
-Because they are in object form it is important to know argument types the event function received.  
-You can find a list of events and their arguments <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Events-List">HERE</a>.  
+Because they are in object form it is important to know what types of arguments the event function received.  
+You can find a list of events and the arguments they recieve <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Events-List">HERE</a>.  
   
 **Returning values from an event callback**  
 Please note that if you are just wanting to modify an events argument values then you don't need to return anything but _null_ from your callback. The callback return values serve a different purpose.  

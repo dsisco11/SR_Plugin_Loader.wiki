@@ -1,13 +1,3 @@
-To use this library in your plugin you need to reference it's assembly(dll) and make sure users know they need to install the _SiscosHooks_ mod in order for your plugin to work.  
-  
-This guide assumes you are comfortable using Visual Studio and know C#. It will not teach you either of those things.  
-  
-Example projects can be found in the examples folder <a href="https://github.com/dsisco11/SiscosHooks/tree/master/Examples">here</a>.  
-  
-  
-To use the hooking library you need to add a reference to it's assembly in SlimeRancher's managed folder which is in it's data folder.  
-<img src="http://i.imgur.com/al3qwAo.png"/>
-  
 **To setup an event hook**  
 `SiscoHook.register(this, HOOK_ID, callback);`  
   

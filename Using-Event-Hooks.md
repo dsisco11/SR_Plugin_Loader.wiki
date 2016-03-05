@@ -27,7 +27,7 @@ The _args_ array contains a list of all arguments that were passed to the functi
   
 **Return_value**  
 The _return_value_ argument is a little complicated.  
-If the hooked event is a POST event, such as _Player_ApplyUpgrade_ or _CellDirector_Post_Update_ then you can just give _return_value_ a value, return from the callback, and the hooked game function will return the value that was set. But keep in mind that other plugins that hooked the same event after your did could also change the value and your change would make no difference.  
+If the hooked event is a POST event, such as _Player_ApplyUpgrade_ or _CellDirector_Post_Update_ then you can just assign _return_value_ a value return from the callback and the hooked game function will return the value that was set. But keep in mind that other plugins which hooked the same event after yours did could alter your change to the _return_value_.  
 To prevent your changes to the _return_value_ from being further altered you can set `early_return = true` in the `Sisco_Return` object you return from your callback.  
 Now if the hooked event is NOT a POST event you *MUST* set `early_return = true` for your `Sisco_Return` or your _return_value_ change will have no effect.  
 This is because there is no way for the hooked function to look at the _return_value_ and know if it should continue doing its normal game logic or abort and immediately return the value.  

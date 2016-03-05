@@ -8,7 +8,7 @@ Called at the beginning of the VakPak's update function.
 **Class**: `WeaponVacuum`  
 ***
   
-### PreEntitySpawn  
+### Pre_Entity_Spawn  
 Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.  
 **Class**: `DirectedActorSpawner`  
 **Args**: `int num, Randoms rand`  
@@ -32,6 +32,7 @@ Fires whenever we need to alter the stats on something because the player is spa
   
 ### Player_CanGetUpgrade  
 Returns a `boolean` value indicating weather or not the player is able to buy an upgrade.  
+**This is POST hook**  
 **Class**: `PlayerState`  
 **Args**: `UpgradeFlag upgrade`  
 **Returns**: `bool`  
@@ -68,12 +69,12 @@ Called to perform capture logic on an entity, an entity is 'captured' when sucke
 ***
   
 ### CellDirector_Pre_Update  
-???  
+Called _before_ a CellDirector performs it's logic each frame.   
 **Class**: `CellDirector`  
 ***
   
 ### CellDirector_Post_Update  
-???  
+Called _after_ a CellDirector performs it's logic each frame.  
 **Class**: `CellDirector`  
 ***
   

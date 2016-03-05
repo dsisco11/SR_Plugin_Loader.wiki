@@ -50,6 +50,7 @@ Every plugin must also include an entry and exit point.
 You do this by declaring two functions named _Load_ and _Unload_.  
 Keep in mind that these functions have to be both _public_ and _static_ as well.  
 <img src="http://i.imgur.com/TzgXc6M.png"/>  
+Both of these functions receive a `GameObject` as a parameter, this object is a Unity GameObject type and is unique to the plugin that receives it.  
   
   
 These functions allow your plugin to be loaded and unloaded.  

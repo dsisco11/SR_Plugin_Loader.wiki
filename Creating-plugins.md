@@ -54,17 +54,14 @@ Both of these functions receive a `GameObject` as a parameter, this object is a 
   
   
 These functions allow your plugin to be loaded and unloaded.  
-In the load function what you want to do is spawn a new unity _GameObject_ in the world and attach a your custom _MonoBehaviour_ class to it.  
+In the _Load_ function what you want to do is attach a your custom _MonoBehaviour_ class to the `GameObject` passed to it.  
 In this case the custom class name is _ExtraControls_, so be sure to replace that with the name of your own custom class.  
-<img src="http://i.imgur.com/izb4NZn.png"/>  
+<img src="http://i.imgur.com/UhWjr5E.png"/>  
   
-Do not forget to call _UnityEngine.Object.DontDestroyOnLoad(SR_Plugin.root);_ or your plugin's game object will be 
-destroyed when the user loads their game from the main menu, or at any other point for that matter.  
-Ignore the line below that in the picture, it is a thing specific to using the <a href="">SiscosHooks library</a> and isn't related to the loader.  
+Now we can't forget to allow the plugin to be unloaded, the plugin loader system will handle cleaning up your plugins presence in the game world but it's your job to unload any unmanaged items you might have created.  
+Do so in the _Unload_ function.  
   
-Now we can't forget to allow the plugin to be unloaded so we need to destroy the plugin's game object in our _Unload_ function.  
-<img src="http://i.imgur.com/ixpR9Xv.png"/>  
-  
+
 That's it for the _SR_Plugin_ part, now you put your plugins logic in that custom _MonoBehaviour_ class you made earlier to handle your plugins actual logic.  
 
 If you are unfamiliar with how unity behaviour classes work then I recommend <a href="https://unity3d.com/learn/tutorials/modules/beginner/scripting/awake-and-start">reading this</a>.  

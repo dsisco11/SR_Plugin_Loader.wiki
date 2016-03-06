@@ -92,11 +92,20 @@ You can change where the game saves & loads world files from with this.
   
 
 ### Pre_Save_Game  
-Fires right before the game writes the save file.  
+Fires right _before_ the game writes the save file.  
+***  
+
+### Post_Save_Game  
+Fires right _after_ the game writes the save file.  
 ***  
   
 ### Pre_Load_Game  
-Fires right before the game loads a save file.  
+Fires right _before_ the game loads a save file.  
+**Args**: `string fileName`  
+***  
+  
+### Post_Load_Game  
+Fires right _after_ the game loads a save file.  
 **Args**: `string fileName`  
 ***  
   

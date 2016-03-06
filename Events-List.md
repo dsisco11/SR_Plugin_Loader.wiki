@@ -30,6 +30,7 @@ You can use this to add custom upgrades.
 Called after the player upgrade UI has instantiated all of the vanilla upgrade items.  
 The return value is a gameobject which is THE upgrade market UI.  
 To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddButton(my_upgrade);` on it and pass it a new instance of `PurchaseUI.Purchasable`.  
+**Class**: `PersonalUpgradeUI`  
 **Returns**: `GameObject upgrades_Kiosk_UI`  
   
   

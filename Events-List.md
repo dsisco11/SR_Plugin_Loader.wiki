@@ -19,8 +19,13 @@ You can change the default spawn ratios here. Look at `((DirectedActorSpawner)se
 **Class**: `DirectedActorSpawner`  
 ***
   
-### EconomyInit  
-Beginning of the economy's initialization. Modify the senders `baseValueMap` var to change item base values.  
+### Pre_Economy_Init  
+Called _before_ the economy has initialized. Modify the senders `baseValueMap` var to change item base values.  
+**Class**: `EconomyDirector`  
+***
+  
+### Post_Economy_Init  
+Called _after_ the economy has initialized.  
 **Class**: `EconomyDirector`  
 ***
 

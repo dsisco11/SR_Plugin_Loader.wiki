@@ -32,7 +32,8 @@ The return value is a gameobject which is THE upgrade market UI.
 To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddButton(my_upgrade);` on it and pass it a new instance of `PurchaseUI.Purchasable`.  
 **Class**: `PersonalUpgradeUI`  
 **Returns**: `GameObject upgrades_Kiosk_UI`  
-  
+***  
+
   
 ### Player_ApplyUpgrade  
 Fires whenever we need to alter the stats on something because the player is spawning.  

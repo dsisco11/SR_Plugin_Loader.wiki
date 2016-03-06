@@ -102,10 +102,12 @@ Fires right _after_ the game writes the save file.
 ### Pre_Load_Game  
 Fires right _before_ the game loads a save file.  
 **Args**: `string fileName`  
+**Returns**: `GameData dat`  
 ***  
   
 ### Post_Load_Game  
 Fires right _after_ the game loads a save file.  
 **Args**: `string fileName`  
+**Returns**: `GameData dat`  
 ***  
   

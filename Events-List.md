@@ -23,6 +23,15 @@ You can change the default spawn ratios here. Look at `((DirectedActorSpawner)se
 Beginning of the economy's initialization. Modify the senders `baseValueMap` var to change item base values.  
 **Class**: `EconomyDirector`  
 ***
+
+### Spawn_Player_Upgrades_UI  
+**POST HOOK**  
+You can use this to add custom upgrades.  
+Called after the player upgrade UI has instantiated all of the vanilla upgrade items.  
+The return value is a gameobject which is THE upgrade market UI.  
+To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddButton(my_upgrade);` on it and pass it a new instance of `PurchaseUI.Purchasable`.  
+**Returns**: `GameObject upgrades_Kiosk_UI`  
+  
   
 ### Player_ApplyUpgrade  
 Fires whenever we need to alter the stats on something because the player is spawning.  

@@ -40,7 +40,7 @@ DESCRIPTION = @"
 "`  
 ***  
   
-### <a id="DEPENDENCIES" href="#DEPENDENCIES">DEPENDENCIES</a>  
+### <span id="DEPENDENCIES" ><a href="#DEPENDENCIES">DEPENDENCIES</a></span>  
 This property allows you to require that the user have certain other plugins installed in order for yours to work.  
 It must be a LIST of `Plugin_Dependency` instances.  
 **Example**: `DEPENDENCIES = new List<Plugin_Dependency>() {

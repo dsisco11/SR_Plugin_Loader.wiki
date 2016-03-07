@@ -19,6 +19,12 @@ Called to perform capture logic on an entity, an entity is 'captured' when sucke
 **Class**: `Vacuumable` (the entity being checked)  
 ***
   
+### VacPak_Consume  
+Called right _before_ the VacPak has consumed an item, you can prevent it from consuming the item by .  
+**Class**: `WeaponVacuum` (the VacPak itself)  
+**Args**: `GameObject obj, ref int slimesInPack, ref List<LiquidSource> cLiquid`
+***
+  
 ### Pre_Entity_Spawn  
 Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.  
 **Class**: `DirectedActorSpawner`  

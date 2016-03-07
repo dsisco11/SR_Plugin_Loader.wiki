@@ -59,7 +59,7 @@ For more information about the different methods supported and how they work, se
   
 Here is a complete example of how your own _PLUGIN_INFO_ declaration might look.  
 
-`
+<code>
 public static Plugin_Data PLUGIN_INFO = new Plugin_Data()
         {
 NAME = "My sick plugin",
@@ -72,6 +72,6 @@ DESCRIPTION = @"
 UPDATE_METHOD = new Update_Method("http://whatever.com/my_sick_plugin.json", UPDATER_TYPE.JSON),
 DEPENDENCIES = new List<Plugin_Dependency>() { new Plugin_Dependency("CustomSlimes", "NotARealAuthor") },
         }
-`  
+</code>
   
 

@@ -38,7 +38,7 @@ This property is _NOT_ required but it is recommended.
 `DESCRIPTION = @"`  
 `- Enhances run speed.`  
 `- Adds dirt slimes.`  
-`"`  
+`",`  
 ***  
   
 ### <a href="#DEPENDENCIES"></a>DEPENDENCIES  

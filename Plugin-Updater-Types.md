@@ -1,0 +1,1 @@
+Here you will find information about the different types of plugin auto update systems the loader supports.  

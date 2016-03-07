@@ -93,16 +93,10 @@ Fires whenever the player lost or received money.
 **Args**: `int money`  
 ***
   
-### CellDirector_Pre_Update  
-Called _before_ a CellDirector performs it's logic each frame.   
+### Pre_Region_Update / Post_Region_Update  
+Called _before_/_after_ a CellDirector performs it's logic each frame.   
 **Class**: `CellDirector`  
-***
-  
-### CellDirector_Post_Update  
-Called _after_ a CellDirector performs it's logic each frame.  
-**Class**: `CellDirector`  
-***
-  
+***  
 
 ### Get_Available_Saves  
 Returns a list of available save files, for the LoadGame screen on the main menu.  

@@ -73,8 +73,8 @@ Fires whenever the players energy value is being altered.
 **Args**: `int energy`  
 ***
   
-### Player_AlteredCash  
-Fires whenever the player looses or received money.  
+### Player_MoneyChanged
+Fires whenever the player lost or received money.  
 **Class**: `PlayerState`  
 **Args**: `int money`  
 ***

@@ -20,7 +20,9 @@ Called to perform capture logic on an entity, an entity is 'captured' when sucke
 ***
   
 ### VacPak_Consume  
-Called right _before_ the VacPak has consumed an item, you can prevent it from consuming the item by .  
+Called right _before_ the VacPak has consumed an item, you can prevent it from consuming the item by doing:  `var o = obj.GetComponent<Vacuumable>();`  
+`if(o.isCaptive() && o.IsTornadoed()) o.release();`  
+
 **Class**: `WeaponVacuum` (the VacPak itself)  
 **Args**: `GameObject obj, ref int slimesInPack, ref List<LiquidSource> cLiquid`
 ***
@@ -137,5 +139,11 @@ Fires right _before_ the game loads a save file.
 Fires right _after_ the game loads a save file.  
 **Args**: `string fileName`  
 **Returns**: `GameData dat`  
+***  
+  
+### Pre_Silo_Input  
+Fires right _before_ a silo try to accept and store an item.  
+**Class**: `SiloStorage`  
+**Args**: `Collider obj` _Collider is a unity physics object class_  
 ***  
   

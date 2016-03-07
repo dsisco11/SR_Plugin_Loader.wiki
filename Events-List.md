@@ -38,13 +38,8 @@ You can change the default spawn ratios here. Look at `((DirectedActorSpawner)se
 **Class**: `DirectedActorSpawner`  
 ***
   
-### Pre_Economy_Init  
-Called _before_ the economy has initialized. Modify the senders `baseValueMap` var to change item base values.  
-**Class**: `EconomyDirector`  
-***
-  
-### Post_Economy_Init  
-Called _after_ the economy has initialized.  
+### Pre_Economy_Init / Post_Economy_Init  
+Called _before_/_after_ the economy has initialized. Modify the senders `baseValueMap` var to change item base values.  
 **Class**: `EconomyDirector`  
 ***
 
@@ -121,22 +116,12 @@ You can change where the game saves & loads world files from with this.
 ***
   
 
-### Pre_Save_Game  
-Fires right _before_ the game writes the save file.  
-***  
-
-### Post_Save_Game  
-Fires right _after_ the game writes the save file.  
+### Pre_Save_Game / Post_Save_Game  
+Fires right _before_/_after_ the game writes the save file.  
 ***  
   
-### Pre_Load_Game  
-Fires right _before_ the game loads a save file.  
-**Args**: `string fileName`  
-**Returns**: `GameData dat`  
-***  
-  
-### Post_Load_Game  
-Fires right _after_ the game loads a save file.  
+### Pre_Load_Game / Post_Load_Game  
+Fires right _before_/_after_ the game loads a save file.  
 **Args**: `string fileName`  
 **Returns**: `GameData dat`  
 ***  
@@ -147,7 +132,7 @@ Fires right _before_/_after_ a silo tries to accept and store an item.
 **Args**: `Collider obj` _Collider is a unity physics object class_  
 ***  
   
-### Pre_Silo_Output/Post_Silo_Output  
+### Pre_Silo_Output / Post_Silo_Output  
 Fires right _before_/_after_ a silo tries to output an item.  
 **Class**: `SiloCatcher`  
 **Args**: `Collider obj` _Collider is a unity physics object class_  

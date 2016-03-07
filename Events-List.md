@@ -8,6 +8,17 @@ Called at the beginning of the VakPak's update function.
 **Class**: `WeaponVacuum`  
 ***
   
+### VacPak_Can_Capture  
+Called to check if an entity can be sucked up by the VacPak.  
+**Class**: `Vacuumable` (the entity being checked)  
+**Returns**: `bool can_suck_up`  
+***
+  
+### VacPak_Capture  
+Called to perform capture logic on an entity, an entity is 'captured' when sucked into the VacPak and enters the inventory.  
+**Class**: `Vacuumable` (the entity being checked)  
+***
+  
 ### Pre_Entity_Spawn  
 Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.  
 **Class**: `DirectedActorSpawner`  
@@ -77,17 +88,6 @@ Fires whenever the players energy value is being altered.
 Fires whenever the player lost or received money.  
 **Class**: `PlayerState`  
 **Args**: `int money`  
-***
-  
-### Vac_Can_Capture  
-Called to check if an entity can be sucked up by the VacPak.  
-**Class**: `Vacuumable` (the entity being checked)  
-**Returns**: `bool can_suck_up`  
-***
-  
-### Vac_Capture  
-Called to perform capture logic on an entity, an entity is 'captured' when sucked into the VacPak and enters the inventory.  
-**Class**: `Vacuumable` (the entity being checked)  
 ***
   
 ### CellDirector_Pre_Update  

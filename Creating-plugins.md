@@ -3,6 +3,7 @@ This guide will walk you through the process of creating a new plugin and specif
 This guide assumes you have are comfortable using Visual Studio.
 This guide will NOT be teaching you how to use Visual Studio" as that topic is far too broad for the scope of this guide.  
   
+## The easy way  
 Alternatively, if you are using VisualStudio then you can just:  
 - Download the plugin project template [here](https://github.com/dsisco11/SR_Plugin_Loader/raw/master/SR_Plugin_Template.vsix)  
 - Double click it to install the template.  
@@ -10,6 +11,7 @@ Alternatively, if you are using VisualStudio then you can just:
 - And skip to [this guide!](https://github.com/dsisco11/SR_Plugin_Loader/wiki/Creating-a-custom-MonoBehaviour-class)  
   
   
+## The hard way  
   
 ## Creating a plugin
 To create your own plugin you first need to include a few key assemblies from your SlimeRancher's "Managed" folder located under it's data folder.  

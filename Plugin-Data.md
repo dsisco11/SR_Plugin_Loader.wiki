@@ -35,10 +35,10 @@ Your plugins version, this MUST be an instance of `Plugin_Version(major, minor)`
 This property is _NOT_ required but it is recommended.  
 **Note**: When specifying this property I recommend using a literal string, this will make it so your description text can contain special non-printable characters such as tabs and newlines.  
 **Example**: 
-`DESCRIPTION = @"
-- Enhances run speed.
-- Adds dirt slimes.
-"`  
+`DESCRIPTION = @"`  
+`- Enhances run speed.`  
+`- Adds dirt slimes.`  
+`"`  
 ***  
   
 ### <a href="#DEPENDENCIES"></a>DEPENDENCIES  

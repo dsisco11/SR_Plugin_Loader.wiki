@@ -28,7 +28,7 @@ Now include the plugin loader in a _using_ statement at the top of the class fil
   
 At this point let's go ahead and side-track to setup the other class that will handle your plugins actual logic.
 Create a new class and name it whatever you want, but it needs to inherit from _MonoBehaviour_.  
-`public static class My_Sick_Mod_2016 : MonoBehaviour`  
+`public class My_Sick_Plugin_2016 : MonoBehaviour`  
 Good. Beautiful. Fantastic.  
   
 

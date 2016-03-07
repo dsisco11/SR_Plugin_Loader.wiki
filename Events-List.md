@@ -141,26 +141,14 @@ Fires right _after_ the game loads a save file.
 **Returns**: `GameData dat`  
 ***  
   
-### Pre_Silo_Input  
-Fires right _before_ a silo tries to accept and store an item.  
+### Pre_Silo_Input / Post_Silo_Input  
+Fires right _before_/_after_ a silo tries to accept and store an item.  
 **Class**: `SiloCatcher`  
 **Args**: `Collider obj` _Collider is a unity physics object class_  
 ***  
   
-### Post_Silo_Input  
-Fires right _after_ a silo accepts and stores an item.  
-**Class**: `SiloCatcher`  
-**Args**: `Collider obj` _Collider is a unity physics object class_  
-***  
-  
-### Pre_Silo_Output  
-Fires right _before_ a silo tries to output an item.  
-**Class**: `SiloCatcher`  
-**Args**: `Collider obj` _Collider is a unity physics object class_  
-***  
-  
-### Post_Silo_Output  
-Fires right _after_ a silo outputs an item.  
+### Pre_Silo_Output/Post_Silo_Output  
+Fires right _before_/_after_ a silo tries to output an item.  
 **Class**: `SiloCatcher`  
 **Args**: `Collider obj` _Collider is a unity physics object class_  
 ***  

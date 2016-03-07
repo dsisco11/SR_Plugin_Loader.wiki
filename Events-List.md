@@ -73,6 +73,12 @@ Fires whenever the players energy value is being altered.
 **Args**: `int energy`  
 ***
   
+### Player_AlteredCash  
+Fires whenever the player looses or received money.  
+**Class**: `PlayerState`  
+**Args**: `int money`  
+***
+  
 ### Vac_Can_Capture  
 Called to check if an entity can be sucked up by the VacPak.  
 **Class**: `Vacuumable` (the entity being checked)  

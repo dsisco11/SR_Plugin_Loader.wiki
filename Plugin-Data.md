@@ -33,8 +33,8 @@ Your plugins version, this MUST be an instance of `Plugin_Version(major, minor)`
 ### <a id="DESCRIPTION" href="#DESCRIPTION">DESCRIPTION</a>  
 This property is _NOT_ required but it is recommended.  
 **Note**: When specifying this property I recommend using a literal string, this will make it so your description text can contain special non-printable characters such as tabs and newlines.  
-**Example**: `
-DESCRIPTION = @"
+**Example**: 
+`DESCRIPTION = @"
 - Enhances run speed.
 - Adds dirt slimes.
 "`  

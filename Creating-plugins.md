@@ -7,7 +7,7 @@ Alternatively, if you are using VisualStudio then you can just:
 - Download the plugin project template [here](https://github.com/dsisco11/SR_Plugin_Loader/raw/master/SR_Plugin_Template.vsix)  
 - Double click it to install the template.  
 - Create a new project using the custom template.  
-- And skip to [this]() section of the guide!  
+- And skip to [this guide!](https://github.com/dsisco11/SR_Plugin_Loader/wiki/Creating-a-custom-MonoBehaviour-class)  
   
   
   

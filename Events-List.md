@@ -1,6 +1,6 @@
 Here you can find a list of all the events offered by the library and information about the arguments they give and the value types they can return.  
   
-All of these events are under the `static class SiscosHooks.HOOK_ID`.  
+All of these events are defined in the `static class SiscosHooks.HOOK_ID`.  
   
   
 ### VacPak_Think  

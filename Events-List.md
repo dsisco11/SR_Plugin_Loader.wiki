@@ -61,7 +61,7 @@ Fires whenever we need to alter the stats on something because the player is spa
 ***
   
 ### Player_CanGetUpgrade  
-Returns a `boolean` value indicating weather or not the player is able to buy an upgrade.  
+Returns a `boolean` value indicating wether or not the player is able to buy an upgrade.  
 **This is POST hook**  
 **Class**: `PlayerState`  
 **Args**: `UpgradeFlag upgrade`  

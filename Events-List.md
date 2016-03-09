@@ -93,8 +93,8 @@ Fires whenever the player lost or received money.
 **Args**: `int money`  
 ***
   
-### Pre_Region_Update / Post_Region_Update  
-Called _before_ / _after_ a CellDirector performs it's logic each frame.   
+### Pre_Region_Spawn_Cycle / Post_Region_Spawn_Cycle  
+Called _before_ / _after_ a CellDirector attempts to spawn animals and slimes.   
 **Class**: `CellDirector`  
 ***  
 

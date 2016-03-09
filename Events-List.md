@@ -110,11 +110,11 @@ You can change where the game saves & loads world files from with this.
 ***
   
 
-### Pre_Save_Game / Post_Save_Game  
-Fires right _before_ / _after_ the game writes the save file.  
+### Game_Saved  
+Fires right _after_ the game writes the save file.  
 ***  
   
-### Pre_Load_Game / Post_Load_Game  
+### Pre_Game_Loaded / Post_Game_Loaded  
 Fires right _before_ / _after_ the game loads a save file.  
 **Args**: `string fileName`  
 **Returns**: `GameData dat`  
@@ -143,5 +143,10 @@ Fires right _before_ / _after_ a garden changes the type of item it will grow du
 _This excludes the type being set after loading the game!_  
 **Class**: `GardenCatcher`  
 **Args**: `Collider obj` _Collider is a unity physics object class_  
+***  
+  
+### ResourceSpawner_Init  
+Fires right _after_ a resource patch initializes after being created.  
+**Class**: `SpawnResource`  
 ***  
   

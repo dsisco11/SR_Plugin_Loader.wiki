@@ -145,7 +145,7 @@ _This excludes the type being set after loading the game!_
 **Args**: `Collider obj` _Collider is a unity physics object class_  
 ***  
   
-### ResourceSpawner_Init  
+### ResourcePatch_Init  
 Fires right _after_ a resource patch initializes after being created.  
 **Class**: `SpawnResource`  
 ***  

@@ -132,3 +132,16 @@ Fires right _before_ / _after_ a silo tries to output an item.
 **Args**: `Collider obj` _Collider is a unity physics object class_  
 ***  
   
+### Garden_Got_Input  
+Fires when a player fires an item into a garden's input canister.  
+**Class**: `GardenCatcher`  
+**Args**: `Collider obj` _Collider is a unity physics object class_  
+***  
+  
+### Pre_Garden_Set_Type / Post_Garden_Set_Type  
+Fires right _before_ / _after_ a garden changes the type of item it will grow due to player input.  
+_This excludes the type being set after loading the game!_
+**Class**: `GardenCatcher`  
+**Args**: `Collider obj` _Collider is a unity physics object class_  
+***  
+  

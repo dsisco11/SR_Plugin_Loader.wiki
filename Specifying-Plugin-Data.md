@@ -54,8 +54,7 @@ new Plugin_Dependency(other_plugin_name, other_plugin_author_name)
 The plugin loader makes adding auto updates to your plugins super easy!  
 If you want to support auto updates for your plugin you can specify which of the update methods should be used to do so.  
 For more information about the different methods supported and how they work, see: <https://github.com/dsisco11/SR_Plugin_Loader/wiki/Plugin-Updater-Types>  
-**Example 1**: `UPDATE_METHOD = new Update_Method("https://github.com/dsisco11/SR_Plugin_Loader", UPDATER_TYPE.GIT),`  
-**Example 2**: `UPDATE_METHOD = new Update_Method("https://github.com/dsisco11/SR_Plugin_Loader/raw/master/Plugins/BeyondSlimes.dll", UPDATER_TYPE.GIT)`  
+**Example**: `UPDATE_METHOD = new Update_Method("https://github.com/dsisco11/SR_Plugin_Loader/raw/master/Plugins/BeyondSlimes.dll", UPDATER_TYPE.GIT)`  
 ***  
   
 Here is a complete example of how your own _PLUGIN_INFO_ declaration might look.  

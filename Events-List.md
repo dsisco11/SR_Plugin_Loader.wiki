@@ -87,10 +87,30 @@ Fires whenever the players energy value is being altered.
 **Args**: `int energy`  
 ***
   
+### Player_AddRads  
+Fires whenever the players radiation level is being altered.  
+**Class**: `PlayerState`  
+**Args**: `float rads`  
+***
+  
 ### Player_MoneyChanged
 Fires whenever the player lost or received money.  
 **Class**: `PlayerState`  
 **Args**: `int money`  
+***
+  
+### Player_Death
+Fires whenever the player dies.  
+Fires after *Player_Sleep_Start* and before *Player_Sleep_End*  
+**Class**: `PlayerState`  
+***
+  
+### Player_Sleep_Start / Player_Sleep_End
+Fires when the player sleep cycle starts and ends.  
+The player sleep cycle is the event where the screen goes black and time moves fast-forwards.  
+Put simply; the sleep cycle occurs when the player dies when the *sleep until morning* button is clicked in the ranch house  
+**Class**: `PlayerState`  
+**Args**: `float awakeTime, float delay_seconds`  
 ***
   
 ### Pre_Region_Spawn_Cycle / Post_Region_Spawn_Cycle  

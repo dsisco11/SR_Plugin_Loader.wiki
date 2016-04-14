@@ -99,18 +99,18 @@ Fires whenever the player lost or received money.
 **Args**: `int money`  
 ***
   
-### Player_Death
+### Player_Death  
 Fires whenever the player dies.  
-Fires after *Player_Sleep_Start* and before *Player_Sleep_End*  
+Fires after *Pre_Player_Sleep* and before *Post_Player_Sleep*  
 **Class**: `PlayerState`  
 ***
   
-### Player_Sleep_Start / Player_Sleep_End
+### Pre_Player_Sleep / Post_Player_Sleep  
 Fires when the player sleep cycle starts and ends.  
 The player sleep cycle is the event where the screen goes black and time moves fast-forwards.  
 Put simply; the sleep cycle occurs when the player dies when the *sleep until morning* button is clicked in the ranch house  
 **Class**: `PlayerState`  
-**Args**: `float awakeTime, float delay_seconds`  
+**Args**: (*Pre_Player_Sleep*)`float awakeTime, float delay_seconds`  
 ***
   
 ### Pre_Region_Spawn_Cycle / Post_Region_Spawn_Cycle  

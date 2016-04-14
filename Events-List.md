@@ -106,11 +106,11 @@ Fires after *Pre_Player_Sleep* and before *Post_Player_Sleep*
 ***
   
 ### Pre_Player_Sleep / Post_Player_Sleep  
-Fires when the player sleep cycle starts and ends.  
+Fires _before_ / _after_ the player sleep cycle starts and ends.  
 The player sleep cycle is the event where the screen goes black and time moves fast-forwards.  
-Put simply; the sleep cycle occurs when the player dies when the *sleep until morning* button is clicked in the ranch house  
+Put simply; the sleep cycle occurs when the player dies, and when the _sleep until morning_ button is clicked in the ranch house.  
 **Class**: `PlayerState`  
-**Args**: (*Pre_Player_Sleep*)`float awakeTime, float delay_seconds`  
+**Args**: (_Pre_Player_Sleep_)`float awakeTime, float delay_seconds`  
 ***
   
 ### Pre_Region_Spawn_Cycle / Post_Region_Spawn_Cycle  

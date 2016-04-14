@@ -45,7 +45,6 @@ Called _before_ / _after_ the economy has initialized. Modify the senders `baseV
 
 ### Spawn_Player_Upgrades_UI  
 **POST HOOK**  
-You can use this to add custom upgrades.  
 Called after the player upgrade UI has instantiated all of the vanilla upgrade items.  
 The return value is a gameobject which is THE upgrade market UI.  
 To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddButton(my_upgrade);` on it and pass it a new instance of `PurchaseUI.Purchasable`.  
@@ -55,12 +54,12 @@ To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddBut
 
   
 ### Player_ApplyUpgrade  
-Fires whenever we need to alter the stats on something because the player is spawning.  
+Fires whenever we need to alter the players stats for a specified upgrade.  
 **Class**: `PlayerState`  
 **Args**: `UpgradeFlag upgrade`  
 ***
   
-### Player_CanGetUpgrade  
+### Player_CanBuyUpgrade  
 Returns a `boolean` value indicating whether or not the player is able to buy an upgrade.  
 **This is POST hook**  
 **Class**: `PlayerState`  

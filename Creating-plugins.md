@@ -59,8 +59,10 @@ Simply add an image named icon.png or thumb.png as a resource to your plugin. Th
 Every plugin must also include an entry and exit point.  
 You do this by declaring two functions named _Load_ and _Unload_.  
 Keep in mind that these functions have to be both _public_ and _static_ as well.  
-<img src="http://i.imgur.com/gawmYkf.png"/>  
-Both of these functions receive a `GameObject` as a parameter, this object is a Unity GameObject type and is unique to the plugin that receives it.  
+`public static void Load(Plugin plugin, GameObject gmObj)`  
+`public static void Unload(GameObject gmObj)`  
+Both of these functions receive two parameters: `Plugin me, GameObject obj` the GameObject is a Unity GameObject type and is unique to the plugin that receives it.  
+No two plugins will be given the same GameObject instance in their _Load_ or _Unload_ functions.  
   
   
 These functions allow your plugin to be loaded and unloaded.  

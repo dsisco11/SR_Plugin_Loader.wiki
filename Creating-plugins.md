@@ -66,7 +66,10 @@ Both of these functions receive a `GameObject` as a parameter, this object is a 
 These functions allow your plugin to be loaded and unloaded.  
 In the _Load_ function what you want to do is attach a your custom _MonoBehaviour_ class to the `GameObject` passed to it.  
 In this case the custom class name is _ExtraControls_, so be sure to replace that with the name of your own custom class.  
-<img src="http://i.imgur.com/UhWjr5E.png"/>  
+`public static void Load(Plugin plugin, GameObject gmObj)`  
+`        {`  
+`            gmObj.AddComponent<ToughLife>();`  
+`        }`  
   
 Now we can't forget to allow the plugin to be unloaded, the plugin loader system will handle cleaning up your plugins presence in the game world but it's your job to unload any unmanaged items you might have created.  
 Do so in the _Unload_ function.  

@@ -44,6 +44,7 @@ Called _before_ / _after_ the economy has initialized. Modify the senders `baseV
 ***
 
 ### Spawn_Player_Upgrades_UI  
+**Obsolete**: see (Custom Upgrades)[https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades]  
 **POST HOOK**  
 Called after the player upgrade UI has instantiated all of the vanilla upgrade items.  
 The return value is a gameobject which is THE upgrade market UI.  
@@ -54,12 +55,14 @@ To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddBut
 
   
 ### Player_ApplyUpgrade  
+**Obsolete**: see (Custom Upgrades)[https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades]   
 Fires whenever we need to alter the players stats for a specified upgrade.  
 **Class**: `PlayerState`  
 **Args**: `UpgradeFlag upgrade`  
 ***
   
 ### Player_CanBuyUpgrade  
+**Obsolete**: see (Custom Upgrades)[https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades]  
 Returns a `boolean` value indicating whether or not the player is able to buy an upgrade.  
 **This is POST hook**  
 **Class**: `PlayerState`  

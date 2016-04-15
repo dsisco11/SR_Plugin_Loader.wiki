@@ -61,7 +61,7 @@ You do this by declaring two functions named _Load_ and _Unload_.
 Keep in mind that these functions have to be both _public_ and _static_ as well.  
 `public static void Load(Plugin plugin, GameObject gmObj)`  
 `public static void Unload(GameObject gmObj)`  
-Both of these functions receive two parameters: `Plugin me, GameObject obj` the GameObject is a Unity GameObject type and is unique to the plugin that receives it.  
+Both of these functions receive a Unity GameObject instance as a parameter with the former _Load_ function also receiving a reference to it's own `Plugin` object.  
 No two plugins will be given the same GameObject instance in their _Load_ or _Unload_ functions.  
   
   

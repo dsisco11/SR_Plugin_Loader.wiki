@@ -8,7 +8,7 @@ Then pass the Upgrade instance to the `Upgrade_System.Register()` function.
 `                Player.Weapon.shootCooldown = 0.125f;`  
 `                Player.Weapon.ejectSpeed += 1f;`  
 `            });`  
-``  
+  
 `            var fireSpeed2 = new PlayerUpgrade(plugin, "firing_speed_2", 2500, "Firing Speed II", "Increases the VacPak's force and firing speed even more!", (GameObject obj) => {`  
 `                Player.Weapon.shootCooldown = 0.110f;`  
 `                Player.Weapon.ejectSpeed += 0.25f;`  

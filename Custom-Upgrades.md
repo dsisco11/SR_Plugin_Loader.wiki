@@ -4,5 +4,14 @@ Then pass the Upgrade instance to the `Upgrade_System.Register()` function.
 **Ex**:  
 `public static void Load(Plugin plugin, GameObject gmObj)`  
 `        {`  
-`            Upgrade_System.Register(new PlayerUpgrade(plugin, "mega_hp_1", 500, "Mega Health", "It's literally OP!", (GameObject obj) => { Player.MaxHealth = 500; }));`  
+`            var fireSpeed1 = new PlayerUpgrade(plugin, "firing_speed_1", 2000, "Firing Speed I", "Increases the VacPak's firing speed and force.", (GameObject obj) => {`  
+`                Player.Weapon.shootCooldown = 0.125f;`  
+`                Player.Weapon.ejectSpeed += 1f;`  
+`            });`  
+``  
+`            var fireSpeed2 = new PlayerUpgrade(plugin, "firing_speed_2", 2500, "Firing Speed II", "Increases the VacPak's force and firing speed even more!", (GameObject obj) => {`  
+`                Player.Weapon.shootCooldown = 0.110f;`  
+`                Player.Weapon.ejectSpeed += 0.25f;`  
+`            });`  
+`            fireSpeed2.Requires(fireSpeed1);`  
 `        }`    

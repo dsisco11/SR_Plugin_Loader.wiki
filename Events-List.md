@@ -44,15 +44,23 @@ Called _before_ / _after_ the economy has initialized. Modify the senders `baseV
 ***
 
 ### Spawn_Player_Upgrades_UI  
-**Obsolete**: see <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades">Custom Upgrades</a>  
+**Obsolete**: To add upgrades see: <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades">Custom Upgrades</a>  
 **POST HOOK**  
 Called after the player upgrade UI has instantiated all of the vanilla upgrade items.  
 The return value is a gameobject which is THE upgrade market UI.  
-To add an upgrade: grab the gameobject's `PurchaseUI` component and call `AddButton(my_upgrade);` on it and pass it a new instance of `PurchaseUI.Purchasable`.  
 **Class**: `PersonalUpgradeUI`  
 **Returns**: `GameObject upgrades_Kiosk_UI`  
 ***  
 
+### Spawn_Plot_Upgrades_UI  
+**Obsolete**: To add upgrades see: <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades">Custom Upgrades</a>  
+**POST HOOK**  
+Called after a plots upgrade UI has instantiated all of the vanilla upgrade items.  
+The return value is a gameobject which is the plot's upgrade terminal.   
+**Class**: `%kind%UI`  
+**Args**: `LandPlot.Id kind`  
+**Returns**: `GameObject upgrade_terminal`  
+***  
   
 ### Player_ApplyUpgrade  
 **Obsolete**: see <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades">Custom Upgrades</a>  

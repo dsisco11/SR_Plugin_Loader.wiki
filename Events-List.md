@@ -33,6 +33,30 @@ Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.
 **Args**: `int num, Randoms rand`  
 ***
   
+### Entity_Spawned  
+Called _AFTER_ any Identifiable type entity spawns in the world.  
+**Sender**: `GameObject entity`  
+**Args**: `Identifiable.Id id`  
+***
+  
+### Slime_Spawned  
+Called _AFTER_ any Slime entity spawns in the world.  
+**Sender**: `GameObject entity`  
+**Args**: `Identifiable.Id id`  
+***
+  
+### Animal_Spawned  
+Called _AFTER_ any Animal entity spawns in the world.  
+**Sender**: `GameObject entity`  
+**Args**: `Identifiable.Id id`  
+***
+  
+### Food_Spawned  
+Called _AFTER_ any Food item spawns in the world.  
+**Sender**: `GameObject entity`  
+**Args**: `Identifiable.Id id`  
+***
+  
 ### EntitySpawner_Init  
 You can change the default spawn ratios here. Look at `((DirectedActorSpawner)sender).cell` which is an instance of the `CellDirector` class.  
 **Class**: `DirectedActorSpawner`  

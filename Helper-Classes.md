@@ -6,7 +6,7 @@ Provides access to `PlayerState` data and extra functions for manipulating vario
   
 ### Game  
 Provides functions for detecting various game state information.  
-Such as if the game is at the main menu.  
+Like if the game is at the main menu.  
   
 ### Sound  
 Provides functions for playing common sounds.  

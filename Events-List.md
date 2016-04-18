@@ -33,26 +33,38 @@ Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.
 **Args**: `int num, Randoms rand`  
 ***
   
-### Entity_Spawned  
+### Spawned_Entity  
 Called _AFTER_ any Identifiable type entity spawns in the world.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Slime_Spawned  
+### Spawned_Slime  
 Called _AFTER_ any Slime entity spawns in the world.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Animal_Spawned  
+### Spawned_Animal  
 Called _AFTER_ any Animal entity spawns in the world.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Food_Spawned  
+### Spawned_Food  
 Called _AFTER_ any Food item spawns in the world.  
+**Sender**: `GameObject entity`  
+**Args**: `Identifiable.Id id`  
+***
+  
+### Spawned_Land_Plot  
+Called _AFTER_ any LandPlot spawns in the world.  
+**Sender**: `GameObject entity`  
+**Args**: `Identifiable.Id id`  
+***
+  
+### Spawned_Garden_Patch  
+Called _AFTER_ any Garden resource patch spawns in the world.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***

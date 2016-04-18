@@ -1,0 +1,23 @@
+Below is a list of static helper classes that each provide access to different features of the game.
+
+### Language  
+Provides access to language translation.  
+  
+### Directors  
+Provides access to the various director-type classes.  
+  
+### GameTime  
+Provides functions for pausing & unpausing the game safely.  
+  
+### Game  
+Provides functions for detecting various game state information.  
+  
+### Ident  
+Provides access to assorted lists of Identifiable.Id's.  
+  
+### Player  
+Provides access to `PlayerState` data and extra functions for manipulating various things about the player or their inventory.  
+  
+### Sound  
+Provides functions for playing common sounds.  
+  

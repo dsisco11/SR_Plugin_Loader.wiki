@@ -177,7 +177,7 @@ You can change where the game saves & loads world files from with this.
   
 
 ### Game_Saved  
-Fires right _after_ the game writes the save file.  
+Fires right _before_ the game writes the save file.  
 **Args**: `string saveFile_WithoutExt`  
 ***  
   
@@ -216,4 +216,14 @@ _This excludes the type being set after loading the game!_
 Fires right _after_ a resource patch initializes after being created.  
 **Class**: `SpawnResource`  
 ***  
+
+### Level_Loaded  
+Fires right _after_ the game loads a new level.  
+**Args**: `int level_idx`  
+***  
+
+### MainMenu_Loaded  
+Fires right _after_ the game loads the main menu and _after_ the plugin loader hooks into it and the MainMenu helper is able to be used.  
+***  
+  
   

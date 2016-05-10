@@ -1,4 +1,4 @@
-To create a custom upgrade instantiate an instance of the _PlayerUpgrade_ or _PlotUpgrade_(Not fully implemented) class.  
+To create a custom upgrade instantiate an instance of the _PlayerUpgrade_ or _PlotUpgrade_ class.  
 **Note**: All custom upgrades need to be created within your plugins Load() function.  
 **Ex**:  
 `public static void Load(Plugin plugin, GameObject gmObj)`  

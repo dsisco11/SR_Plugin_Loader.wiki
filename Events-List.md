@@ -78,6 +78,11 @@ You can change the default spawn ratios here. Look at `((DirectedActorSpawner)se
 Called _before_ / _after_ the economy has initialized. Modify the senders `baseValueMap` var to change item base values.  
 **Class**: `EconomyDirector`  
 ***
+  
+### Economy_Updated  
+Called whenever the economy updates it's prices. Modify the senders `baseValueMap` var to change economy item base values.  
+**Class**: `EconomyDirector`  
+***
 
 ### Spawn_Player_Upgrades_UI  
 **Obsolete**: To add upgrades see: <a href="https://github.com/dsisco11/SR_Plugin_Loader/wiki/Custom-Upgrades">Custom Upgrades</a>  

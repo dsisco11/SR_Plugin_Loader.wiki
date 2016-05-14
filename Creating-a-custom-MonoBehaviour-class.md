@@ -7,6 +7,7 @@ This custom class you have just created is now a Unity GameObject component, you
   
 Now the first place your plugin will start running is in it's `Start()` or `Awake()` functions.  
 The `Awake()` function will always fire before the `Start()` function will but you might not always want that.  
+The reason for this is that the `Start()` function fires after all scripts attached to a GameObject have initialized, so if your script needs to interact with other's which are also attached to the same GameObject then it should only do so after `Start()` has fired!  
 So give your class a private function named either _Start_ or _Awake_.  
 
 The last thing you need to do is go back to the SR_Plugin class and in the `Load(GameObject go)` function add your custom class to the GameObject as a component.  

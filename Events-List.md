@@ -162,7 +162,7 @@ Fires whenever the player spawn into the game world or when they re-spawn after 
   
 ### Player_Sleep_Begin / Player_Sleep_End  
 Fires _before_ / _after_ the player sleep cycle starts and ends.  
-The player sleep cycle is the event where the screen goes black and time moves fast-forwards.  
+The player sleep cycle is the event where the screen goes black and time fast-forwards to the next day.  
 Put simply; the sleep cycle occurs when the player dies, and when the _sleep until morning_ button is clicked in the ranch house.  
 **Args**: (_Player_Sleep_Begin_)`float awakeTime, float delay_seconds`  
 ***

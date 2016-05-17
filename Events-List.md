@@ -33,38 +33,38 @@ Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.
 **Args**: `int num, Randoms rand`  
 ***
   
-### Spawned_Entity  
-Called _AFTER_ any Identifiable type entity spawns in the world.  
+### Spawned_Entity / Destroyed_Entity  
+Called _AFTER_ any Identifiable type entity spawns in the world / is destroyed.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Spawned_Slime  
-Called _AFTER_ any Slime entity spawns in the world.  
+### Spawned_Slime / Destroyed_Slime  
+Called _AFTER_ any Slime entity spawns in the world / is destroyed.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Spawned_Animal  
-Called _AFTER_ any Animal entity spawns in the world.  
+### Spawned_Animal / Destroyed_Animal  
+Called _AFTER_ any Animal entity spawns in the world / is destroyed.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Spawned_Food  
-Called _AFTER_ any Food item spawns in the world.  
+### Spawned_Food / Destroyed_Food  
+Called _AFTER_ any Food item spawns in the world / is destroyed.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Spawned_Land_Plot  
-Called _AFTER_ any LandPlot spawns in the world.  
+### Spawned_Land_Plot / Destroyed_Land_Plot  
+Called _AFTER_ any LandPlot spawns in the world / is destroyed.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***
   
-### Spawned_Garden_Patch  
-Called _AFTER_ any Garden resource patch spawns in the world.  
+### Spawned_Garden_Patch / Destroyed_Garden_Patch  
+Called _AFTER_ any Garden resource patch spawns in the world / is destroyed.  
 **Sender**: `GameObject entity`  
 **Args**: `Identifiable.Id id`  
 ***

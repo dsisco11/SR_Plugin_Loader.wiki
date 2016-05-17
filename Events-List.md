@@ -157,7 +157,7 @@ When the player dies the game locks character input, turns the screen black, and
 ***
   
 ### Player_Spawn  
-Fires whenever the player re-spawns after dying.  
+Fires whenever the player spawn into the game world or when they re-spawn after dying.  
 ***
   
 ### Player_Sleep_Begin / Player_Sleep_End  
